@@ -1,0 +1,279 @@
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 2rem;
+    margin-bottom: 4rem;
+    max-width: 100%;
+    width:100%;
+}
+
+main * {
+    max-width: 100rem;;
+}
+
+header {
+    width: 100%;
+}
+
+h1 {
+    padding-top: calc((100vh - 10rem)/4);
+    padding-bottom: calc((100vh - 10rem)*3/4);
+    font-family: "Almendra SC", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 10rem;
+    text-align: center;
+    background-image: url('./The_Last_Supper_Short.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    max-width: 100vw;
+    margin: 0;
+    color: white;
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #ffd700, 0 0 40px #ffd700;
+}
+
+#arrow {
+    position: absolute;
+    bottom: 1rem;
+    left: calc((100% - 4rem)/2);
+    filter:drop-shadow(0 0 10px #fff); 
+    width: 4rem;
+    opacity: 0;
+    animation: blink 3s ease-in-out 2s infinite;
+}
+
+h2 {
+    font-size: 6rem;
+    font-family: "Almendra", serif;
+}
+
+h3 {
+    font-size: 4rem;
+    font-family: "Almendra Display", serif;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+h4 {
+    font-family: "Almendra", serif;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.subsection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+#about, #contact, #activities {
+    gap: 8rem;
+    margin-inline: 5%;
+    margin-block: 16rem;
+}
+
+#specific > * {
+    margin-bottom: 8rem;
+}
+
+.numbers {
+    font-family: "Quintessential", serif;
+    color: black;
+}
+
+li {
+    margin-block: 1rem;
+}
+
+.flex {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+}
+
+#left, .column1, .column2 {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+a:link, a:visited, a:active {
+    color:  #ec1aff;
+    text-decoration: none;
+}
+
+a:hover {
+    color:  #b300c4;
+}
+
+#social * { 
+    display: block;
+}
+
+iframe {
+    height: 37.5rem;
+    width: 50rem;
+}
+
+#columns {
+    display: flex;
+    flex-direction: row;
+    gap: 6rem;
+}
+
+#columns p {
+    width: 37.5rem;
+}
+
+#columns img {
+    margin-bottom: 1rem;
+}
+
+img {
+    aspect-ratio: 3/4 auto;
+}
+
+#beliefs {
+    margin-bottom: 0;
+}
+
+@media only screen and (max-width: 100rem) {
+    #outdoorMinistry h3 {
+        width: min-content;
+    }
+
+    #columns {
+        gap: 3rem;
+    }
+
+    h1 {
+        font-size: 10vw;
+        padding-top: calc((100vh - 10vw)/4);
+        padding-bottom: calc((100vh - 10vw)*3/4);
+    }
+
+    h2 {
+        font-size: 8vw;
+    }
+
+    h3 {
+        font-size: 6vw;
+    }
+
+    #about img {
+        width: 40%;
+    }
+
+    #columns * {
+        max-width: calc(45vw - 2.5rem) /* (100% (total width) - 10% (inline margins added together) - 5rem (gap))/2 (two columns)*/
+
+    }
+
+    iframe {
+        width: calc(90vw - 31.5rem)
+    }
+
+    #about, #contact, #activities {
+        gap: 6vw;
+    }
+    
+    #specific > * {
+        margin-block: 20vw;
+    }
+
+    body {
+        margin-bottom: 4vw;
+    }
+}
+
+@media only screen and (max-width: 75rem) {
+    .subsection, .flex {
+        flex-direction: column;
+    }
+
+    #about img {
+        width: 80%;
+    }
+
+    #about {
+        width: 90%;
+    }
+
+    .desktop {
+        display: none;
+    }
+    
+    iframe {
+        width: 80vw;
+    }
+
+    #left {
+        display: flex;
+        flex-direction: row;
+    }
+
+    #left > * {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    #specific .phone {
+        margin-top: 0;
+    }
+}
+
+@media only screen and (min-width: 75rem) {
+    .phone {
+        display: none;
+    }
+}
+
+@media only screen and (max-width: 50rem) {
+    p, li, h4, a, address, footer {
+        font-size: 4vw;
+    }
+
+    #columns {
+        flex-direction: column;
+    }
+    
+    #columns * {
+        max-width: 90vw;
+    }
+
+    #about img {
+        width: 90%;
+    }
+}
+
+@keyframes blink {
+    0% {
+        opacity:0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity:0;
+    }
+}
